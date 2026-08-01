@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>جدول مذاكرة - Fundamentals Of Programming With C++</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f8f9fa;
+        color: #333;
+        padding: 20px;
+        line-height: 1.6;
+    }
+    h1 {
+        text-align: center;
+        color: #0056b3;
+        margin-bottom: 10px;
+    }
+    .subtitle {
+        text-align: center;
+        color: #666;
+        margin-bottom: 30px;
+        font-size: 15px;
+    }
+    .progress-wrap {
+        max-width: 700px;
+        margin: 0 auto 30px;
+        background: #fff;
+        border-radius: 8px;
+        padding: 15px 20px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .progress-bar-bg {
+        background: #e9ecef;
+        border-radius: 6px;
+        height: 18px;
+        overflow: hidden;
+        margin-top: 8px;
+    }
+    .progress-bar-fill {
+        background: #28a745;
+        height: 100%;
+        width: 0%;
+        transition: width 0.3s;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: #fff;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        margin-bottom: 25px;
+    }
+    th, td {
+        padding: 10px 14px;
+        border: 1px solid #dee2e6;
+        text-align: right;
+    }
+    th {
+        background-color: #0056b3;
+        color: #fff;
+        font-size: 16px;
+    }
+    tr:nth-child(even) { background-color: #f2f2f2; }
+    tr:hover { background-color: #e9ecef; }
+    a.btn {
+        display: inline-block;
+        padding: 6px 12px;
+        background-color: #dc3545;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 4px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+    a.btn:hover { background-color: #c82333; }
+    .center { text-align: center; }
+    .week-title {
+        background-color: #e2e3e5;
+        font-weight: bold;
+        color: #383d41;
+        text-align: center;
+        font-size: 19px;
+    }
+    .week-title.w1 { background-color: #d1ecf1; color: #0c5460; }
+    .week-title.w2 { background-color: #d4edda; color: #155724; }
+    .week-title.w3 { background-color: #fff3cd; color: #856404; }
+    .week-title.w4 { background-color: #f8d7da; color: #721c24; }
+    .week-title.w5 { background-color: #e2d9f3; color: #4b2e83; }
+    input[type="checkbox"] { width: 18px; height: 18px; cursor: pointer; }
+    .day-label { font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1>🗓️ جدول مذاكرة كورس C++ (Fundamentals Of Programming With C++)</h1>
+<p class="subtitle">كورس الزيرو - 78 فيديو - مقسّم على 5 أسابيع (25 يوم مذاكرة، 5 أيام/أسبوع)</p>
+
+<div class="progress-wrap">
+    <strong>نسبة الإنجاز: <span id="progressText">0%</span></strong>
+    <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressBar"></div></div>
+</div>
+
+<table>
+<thead>
+<tr>
+    <th>اليوم</th>
+    <th>الفيديوهات</th>
+    <th class="center">رابط البلاي ليست</th>
+    <th class="center">تم الإنجاز</th>
+</tr>
+</thead>
+<tbody>
+
+<tr><td colspan="4" class="week-title w1">📌 الأسبوع 1</td></tr>
+<tr><td class="day-label">اليوم 1</td><td>فيديو 1 - 3</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 2</td><td>فيديو 4 - 6</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 3</td><td>فيديو 7 - 9</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 4</td><td>فيديو 10 - 12</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 5</td><td>فيديو 13 - 16</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+
+<tr><td colspan="4" class="week-title w2">📌 الأسبوع 2</td></tr>
+<tr><td class="day-label">اليوم 6</td><td>فيديو 17 - 19</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 7</td><td>فيديو 20 - 22</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 8</td><td>فيديو 23 - 25</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 9</td><td>فيديو 26 - 28</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 10</td><td>فيديو 29 - 31</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+
+<tr><td colspan="4" class="week-title w3">📌 الأسبوع 3</td></tr>
+<tr><td class="day-label">اليوم 11</td><td>فيديو 32 - 34</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 12</td><td>فيديو 35 - 37</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 13</td><td>فيديو 38 - 41</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 14</td><td>فيديو 42 - 44</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 15</td><td>فيديو 45 - 47</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+
+<tr><td colspan="4" class="week-title w4">📌 الأسبوع 4</td></tr>
+<tr><td class="day-label">اليوم 16</td><td>فيديو 48 - 50</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 17</td><td>فيديو 51 - 53</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 18</td><td>فيديو 54 - 56</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 19</td><td>فيديو 57 - 59</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 20</td><td>فيديو 60 - 62</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+
+<tr><td colspan="4" class="week-title w5">📌 الأسبوع 5</td></tr>
+<tr><td class="day-label">اليوم 21</td><td>فيديو 63 - 66</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 22</td><td>فيديو 67 - 69</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 23</td><td>فيديو 70 - 72</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 24</td><td>فيديو 73 - 75</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+<tr><td class="day-label">اليوم 25</td><td>فيديو 76 - 78 (خلصت الكورس بالكامل ✅)</td><td class="center"><a class="btn" href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS" target="_blank">شاهد</a></td><td class="center"><input type="checkbox"></td></tr>
+
+</tbody>
+</table>
+
+<script>
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    const progressBar = document.getElementById('progressBar');
+    const progressText = document.getElementById('progressText');
+
+    function updateProgress() {
+        const total = checkboxes.length;
+        const checked = document.querySelectorAll('input[type="checkbox"]:checked').length;
+        const pct = total ? Math.round((checked / total) * 100) : 0;
+        progressBar.style.width = pct + '%';
+        progressText.textContent = pct + '% (' + checked + ' من ' + total + ')';
+    }
+
+    checkboxes.forEach(cb => cb.addEventListener('change', updateProgress));
+    updateProgress();
+</script>
+
+</body>
+</html>
