@@ -154,16 +154,40 @@
     const progressBar = document.getElementById('progressBar');
     const progressText = document.getElementById('progressText');
 
+    // مفتاح الحفظ في المتصفح (مختلف عن باقي الصفحات عشان ميتداخلوش)
+    const storageKey = 'cpp_level2_progress';
+
+    function loadProgress() {
+        const savedData = JSON.parse(localStorage.getItem(storageKey)) || {};
+        checkboxes.forEach((cb, index) => {
+            if (savedData[index]) {
+                cb.checked = true;
+            }
+        });
+        updateProgress();
+    }
+
     function updateProgress() {
         const total = checkboxes.length;
-        const checked = document.querySelectorAll('input[type="checkbox"]:checked').length;
-        const pct = total ? Math.round((checked / total) * 100) : 0;
+        let checkedCount = 0;
+        const savedData = {};
+
+        checkboxes.forEach((cb, index) => {
+            if (cb.checked) {
+                checkedCount++;
+                savedData[index] = true;
+            }
+        });
+
+        localStorage.setItem(storageKey, JSON.stringify(savedData));
+
+        const pct = total ? Math.round((checkedCount / total) * 100) : 0;
         progressBar.style.width = pct + '%';
-        progressText.textContent = pct + '% (' + checked + ' من ' + total + ')';
+        progressText.textContent = pct + '% (' + checkedCount + ' من ' + total + ')';
     }
 
     checkboxes.forEach(cb => cb.addEventListener('change', updateProgress));
-    updateProgress();
+    loadProgress();
 </script>
 
 </body>
